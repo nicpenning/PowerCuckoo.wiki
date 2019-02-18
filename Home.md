@@ -17,9 +17,10 @@
 ![](https://github.com/nicpenning/PowerCuckoo/blob/master/images/s4b.png)
 
 (Note: Successful Cuckoo setup will display Cuckoo hostname and version. A failed Cuckoo setup will cause the script to quit.)
+
 5. Type in your email address that Outlook is using. Make sure Outlook is currently running, if it is not, please start it.
 
-![](https://github.com/nicpenning/PowerCuckoo/blob/master/image/s/s5.png)
+![](https://github.com/nicpenning/PowerCuckoo/blob/master/images/s5.png)
 
 6. Select the folder you wish to read Unread messages from (Example: Cuckoo [FromStep 2])
 

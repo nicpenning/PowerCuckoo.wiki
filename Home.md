@@ -7,7 +7,7 @@
 
 ![](https://github.com/nicpenning/PowerCuckoo/blob/master/images/s2.png)
 
-3. Execute your local copy of PowerCuckoo
+3. Execute your local copy of PowerCuckoo.ps1
 
 ![](https://github.com/nicpenning/PowerCuckoo/blob/master/images/s3.png)
 

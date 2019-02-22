@@ -1,5 +1,10 @@
 # Welcome to the PowerCuckoo wiki!
 
+<p align="center">
+  <img src="https://github.com/nicpenning/PowerCuckoo/blob/master/images/PowerCuckooLogo.png">
+</p>
+
+***
 ## Hopefully this will get you started on how to use this tool.
 
 1. Load Outlook
